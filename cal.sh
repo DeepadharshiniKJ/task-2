@@ -3,4 +3,9 @@ Addition
 
 sub 
  x=c-b
+ 
+
+ mul
+
+ x=a*b
 
